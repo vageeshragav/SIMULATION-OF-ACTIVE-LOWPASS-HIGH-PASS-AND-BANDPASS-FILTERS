@@ -18,6 +18,14 @@ LT-Spice
 
 
 ## SIMULATION OUTPUT:
+## LOW PASS FILTER
+<img width="1600" height="852" alt="image" src="https://github.com/user-attachments/assets/55164f28-e9cf-479a-b40f-261ee43ac263" />
+## HIGH PASS FILTER ##
+
+<img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/0e68afd1-f61d-4ec3-b466-2c195692fe17" />
+
+## BAND PASS FILTER ##
+<img width="1600" height="840" alt="image" src="https://github.com/user-attachments/assets/6f454f36-ac6e-4c5a-b1e1-ddd44b607711" />
 
 
 ## RESULT :
